@@ -34,6 +34,13 @@ namespace AutoszervizKezelo
 
             return Munkaora * oradij + Alkatreszar;
         }
-        
+        public override string ToString()
+        {
+            string statusz = garancialis ? "Garanciális" : "Fizetős";
+            return $"Ügyfél: {ugyfelNev}, Kategória: {Kategoria}, " +
+                   $"Munkaórák: {Munkaora}, Alkatrészár: {Alkatreszar} Ft, " +
+                   $"Státusz: {statusz}, Fizetendő: {FizetendoOsszeg()} Ft";
+        }
+
     }
 }
