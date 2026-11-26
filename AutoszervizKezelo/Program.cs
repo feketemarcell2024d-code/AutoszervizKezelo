@@ -7,7 +7,7 @@ munkalapok.ForEach(Console.WriteLine);
 
 Console.WriteLine("\nAlapvető statisztikák:");
 Console.WriteLine($"Szerviz teljes bevétele: {munkalapok.Sum(x => x.FizetendoOsszeg())} Ft");
-Console.WriteLine($"Legrövidebb javítás: {munkalapok.Min(x => x.Munkaora)} leghosszabb javítás: {munkalapok.Max(x => x.Munkaora)} óra");
+Console.WriteLine($"Legrövidebb javítás: {munkalapok.Min(x => x.Munkaora)} leghosszabb javítás {munkalapok.Max(x => x.Munkaora)} óra");
 Console.WriteLine($"Átlagos munkaidő: {munkalapok.Average(x => x.Munkaora):F1} óra");
 var legtobb = munkalapok.MaxBy(x => x.FizetendoOsszeg())!;
 Console.WriteLine($"Legtöbbet fizető ügyfél: {legtobb.ugyfelNev} ({legtobb.FizetendoOsszeg()} Ft)");
